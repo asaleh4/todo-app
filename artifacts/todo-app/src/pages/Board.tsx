@@ -117,7 +117,7 @@ export default function Board() {
       <header className="flex-shrink-0 flex items-center gap-3 px-7 py-4 border-b border-border bg-card shadow-sm">
         <div className="flex items-center gap-3 flex-1 min-w-0">
           <h1 className="text-[17px] font-semibold tracking-tight text-foreground">
-            Projects
+            Yoyo's Task Board
           </h1>
           <span
             className="text-xs bg-accent text-accent-foreground rounded-full px-2.5 py-0.5 font-medium select-none"
